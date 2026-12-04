@@ -4,24 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mahadev Agencies | Cello, Hawkins, Safari &amp; Synexon - Upper Gummat, Jammu</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root { --green:#1C573E; --dark:#133E2C; --cream:#EADCD1; --bg:#F7F2EE; --fb:#1877F2; --text:#1A1F1C; --muted:#526058; --border:rgba(28,87,62,.15); --shadow:0 8px 24px rgba(28,87,62,.08); }
     * { box-sizing:border-box; margin:0; padding:0; }
     html { scroll-behavior:smooth; }
-    body { font-family:'Plus Jakarta Sans',sans-serif; color:var(--text); background:var(--bg); line-height:1.55; }
-    h1,h2,h3,.serif { font-family:'Playfair Display',serif; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--text); background:var(--bg); line-height:1.55; }
     a { text-decoration:none; color:inherit; }
     .container { width:90%; max-width:1180px; margin:0 auto; }
-    .top-bar { background:var(--dark); color:var(--cream); font-size:.84rem; padding:8px; text-align:center; }
+    .top-bar { background:var(--dark); color:var(--cream); font-size:.85rem; padding:8px; text-align:center; }
     .top-bar a, footer a { text-decoration:underline; font-weight:600; }
     header { background:var(--cream); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; }
     .nav { display:flex; justify-content:space-between; align-items:center; padding:12px 0; }
     .brand { display:flex; align-items:center; gap:12px; }
     .brand img { width:54px; height:54px; border-radius:50%; object-fit:cover; border:2px solid var(--green); }
-    .brand-title { font:italic 700 1.4rem 'Playfair Display',serif; color:var(--green); line-height:1.1; }
+    .brand-title { font-family:Georgia,serif; font-style:italic; font-weight:700; font-size:1.4rem; color:var(--green); line-height:1.1; }
     .brand-sub { font-size:.76rem; color:var(--muted); }
-    nav ul { display:flex; list-style:none; gap:24px; align-items:center; }
+    nav ul { display:flex; list-style:none; gap:22px; align-items:center; }
     nav a { font-weight:600; font-size:.94rem; color:var(--green); }
     .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 20px; border-radius:8px; font-weight:600; font-size:.9rem; cursor:pointer; border:none; transition:.2s; }
     .btn-primary { background:var(--green); color:#fff; }
@@ -33,7 +31,7 @@
     .hero { background:linear-gradient(135deg,var(--cream),#F4ECE6); padding:56px 0; border-bottom:1px solid var(--border); }
     .grid-2 { display:grid; grid-template-columns:1.15fr .85fr; gap:40px; align-items:center; }
     .badge { display:inline-block; background:rgba(28,87,62,.1); color:var(--green); padding:6px 14px; border-radius:50px; font-size:.8rem; font-weight:700; margin-bottom:14px; }
-    .hero h1 { font-size:2.6rem; color:var(--green); line-height:1.18; margin-bottom:16px; }
+    .hero h1 { font-family:Georgia,serif; font-size:2.55rem; color:var(--green); line-height:1.18; margin-bottom:16px; }
     .hero p, .sec-head p, .muted { color:var(--muted); }
     .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:24px; }
     .logo-card { background:var(--cream); border:2px solid var(--green); border-radius:18px; padding:24px; text-align:center; box-shadow:var(--shadow); }
@@ -42,11 +40,11 @@
     .brands-title { text-align:center; font-size:.8rem; text-transform:uppercase; letter-spacing:1.2px; color:var(--muted); font-weight:700; margin-bottom:16px; }
     .brand-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
     .brand-box { background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:14px; text-align:center; }
-    .brand-box svg { height:34px; margin-bottom:6px; }
+    .brand-pill { display:inline-block; padding:6px 18px; border-radius:6px; font-weight:800; font-size:1.1rem; letter-spacing:1.5px; color:#fff; margin-bottom:6px; }
     .brand-box span { display:block; font-size:.78rem; color:var(--muted); }
     section { padding:64px 0; }
     .sec-head { text-align:center; max-width:660px; margin:0 auto 36px; }
-    .sec-head h2 { font-size:2.1rem; color:var(--green); margin-bottom:8px; }
+    .sec-head h2 { font-family:Georgia,serif; font-size:2.1rem; color:var(--green); margin-bottom:8px; }
     .card { background:#fff; padding:28px; border-radius:14px; border:1px solid var(--border); box-shadow:var(--shadow); }
     .feat-list { list-style:none; display:grid; gap:10px; margin-top:14px; font-size:.94rem; }
     .filters { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin-bottom:32px; }
@@ -55,15 +53,16 @@
     .prod-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:22px; }
     .prod-card { background:#fff; border-radius:14px; border:1px solid var(--border); padding:20px; display:flex; flex-direction:column; justify-content:space-between; box-shadow:var(--shadow); }
     .prod-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; padding-bottom:8px; border-bottom:1px solid #F1F5F9; }
+    .b-tag { font-size:.75rem; font-weight:800; padding:3px 10px; border-radius:4px; color:#fff; letter-spacing:1px; }
     .pill { font-size:.7rem; font-weight:700; text-transform:uppercase; color:var(--green); background:var(--cream); padding:3px 8px; border-radius:5px; }
-    .prod-img { width:100%; height:170px; object-fit:contain; background:var(--bg); border-radius:10px; padding:10px; margin-bottom:12px; }
-    .prod-card h3 { font-size:1.15rem; margin-bottom:6px; }
+    .prod-img { width:100%; height:170px; object-fit:contain; background:var(--bg); border-radius:10px; padding:10px; margin-bottom:12px; display:block; }
+    .prod-card h3 { font-size:1.12rem; margin-bottom:6px; }
     .prod-card p { font-size:.86rem; color:var(--muted); margin-bottom:16px; }
     .reviews { background:var(--cream); border-block:1px solid var(--border); }
     .rev-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:22px; }
     .stars { color:#D97706; margin-bottom:8px; }
     .info-box { background:var(--green); color:#fff; padding:30px; border-radius:16px; display:flex; flex-direction:column; justify-content:space-between; }
-    .info-box h3 { color:var(--cream); font-size:1.6rem; margin-bottom:8px; }
+    .info-box h3 { font-family:Georgia,serif; color:var(--cream); font-size:1.6rem; margin-bottom:8px; }
     .info-item { margin-top:14px; }
     .info-item strong { display:block; color:var(--cream); font-size:.82rem; text-transform:uppercase; }
     .map-box { margin-top:18px; border-radius:12px; overflow:hidden; border:2px solid var(--cream); height:180px; }
@@ -135,10 +134,10 @@
     <div class="container">
       <div class="brands-title">Authorized Brands Available In-Store</div>
       <div class="brand-grid">
-        <div class="brand-box"><svg viewBox="0 0 160 44"><rect x="4" y="4" width="152" height="36" rx="18" fill="#DD1E24"/><text x="80" y="29" text-anchor="middle" fill="#FFF" font-weight="800" font-size="22" letter-spacing="2">CELLO</text></svg><span>Kitchen Appliances &amp; Tableware</span></div>
-        <div class="brand-box"><svg viewBox="0 0 175 44"><rect x="4" y="4" width="167" height="36" rx="6" fill="#DB0000"/><text x="87" y="29" text-anchor="middle" fill="#FFF" font-family="Georgia,serif" font-weight="700" font-size="22">Hawkins</text></svg><span>Pressure Cookers (3L–22L) &amp; Cooktops</span></div>
-        <div class="brand-box"><svg viewBox="0 0 160 44"><rect x="4" y="4" width="152" height="36" rx="6" fill="#284290"/><text x="80" y="29" text-anchor="middle" fill="#FFF" font-weight="800" font-size="21" letter-spacing="1.5">safari</text></svg><span>Trolley Luggage (20", 24", 28")</span></div>
-        <div class="brand-box"><svg viewBox="0 0 175 44"><rect x="4" y="4" width="167" height="36" rx="6" fill="#1E293B"/><text x="87" y="28" text-anchor="middle" fill="#F59E0B" font-weight="800" font-size="19" letter-spacing="1.5">SYNEXON</text></svg><span>Trolley Luggage (20", 24", 28")</span></div>
+        <div class="brand-box"><div class="brand-pill" style="background:#DD1E24;border-radius:20px;">CELLO</div><span>Kitchen Appliances &amp; Tableware</span></div>
+        <div class="brand-box"><div class="brand-pill" style="background:#DB0000;font-family:Georgia,serif;">Hawkins</div><span>Pressure Cookers (3L–22L) &amp; Cooktops</span></div>
+        <div class="brand-box"><div class="brand-pill" style="background:#284290;">safari</div><span>Trolley Luggage (20", 24", 28")</span></div>
+        <div class="brand-box"><div class="brand-pill" style="background:#1E293B;color:#F59E0B;">SYNEXON</div><span>Trolley Luggage (20", 24", 28")</span></div>
       </div>
     </div>
   </div>
@@ -147,7 +146,7 @@
     <div class="container grid-2">
       <div>
         <span class="badge">About Mahadev Agencies</span>
-        <h2 class="serif" style="font-size:2rem;color:var(--green);margin-bottom:14px;">Serving Jammu Households with Genuine Brands &amp; Honest Pricing</h2>
+        <h2 style="font-family:Georgia,serif;font-size:2rem;color:var(--green);margin-bottom:14px;">Serving Jammu Households with Genuine Brands &amp; Honest Pricing</h2>
         <p class="muted" style="margin-bottom:14px;">Located right <strong>near J&amp;K Bank at Upper Gummat, Jammu</strong>, Mahadev Agencies brings essential home appliances, cookware, tableware, and travel luggage together under one roof.</p>
         <p class="muted">Whether you need a compact 3L family cooker, a 22L commercial Hawkins cooker, Cello kitchen appliances, or 20", 24", and 28" trolley bags from Safari and Synexon, we offer authentic warranty-backed stock.</p>
       </div>
@@ -170,13 +169,48 @@
         <p>Filter by brand to explore our in-store catalog. Click <strong>Inquire Price / Stock</strong> on any item.</p>
       </div>
       <div class="filters">
-        <button class="filter-btn active" data-filter="all">All Products (15)</button>
-        <button class="filter-btn" data-filter="cello">Cello (11)</button>
-        <button class="filter-btn" data-filter="hawkins">Hawkins (2)</button>
-        <button class="filter-btn" data-filter="safari">Safari (1)</button>
-        <button class="filter-btn" data-filter="synexon">Synexon (1)</button>
+        <button class="filter-btn active" onclick="filterItems('all',this)">All Products (15)</button>
+        <button class="filter-btn" onclick="filterItems('cello',this)">Cello (11)</button>
+        <button class="filter-btn" onclick="filterItems('hawkins',this)">Hawkins (2)</button>
+        <button class="filter-btn" onclick="filterItems('safari',this)">Safari (1)</button>
+        <button class="filter-btn" onclick="filterItems('synexon',this)">Synexon (1)</button>
       </div>
-      <div class="prod-grid" id="productGrid"></div>
+
+      <div class="prod-grid" id="productGrid">
+        <!-- Cello -->
+        <div class="prod-card" data-cat="cello"><div><div class="prod-top"><span class="b-tag" style="background:#DD1E24;border-radius:12px;">CELLO</span><span class="pill">Appliances</span></div><img src="cello-mixer.jpg" alt="Cello Mixer Grinder" class="prod-img" /><h3>Cello Mixer Grinder</h3><p>High-power copper motor mixer grinders with multi-purpose stainless steel jars for daily grinding and chutneys.</p></div><button class="btn btn-outline" onclick="ask('Cello','Cello Mixer Grinder')">Inquire Price / Stock</button></div>
+
+        <div class="prod-card" data-cat="cello"><div><div class="prod-top"><span class="b-tag" style="background:#DD1E24;border-radius:12px;">CELLO</span><span class="pill">Appliances</span></div><img src="cello-rio.jpg" alt="Cello Rio Juicer Mixer Grinder" class="prod-img" /><h3>Cello Rio Juicer Mixer Grinder</h3><p>All-in-one juicer mixer grinder designed for fresh fruit juicing, smooth blending, and masala grinding.</p></div><button class="btn btn-outline" onclick="ask('Cello','Cello Rio Juicer Mixer Grinder')">Inquire Price / Stock</button></div>
+
+        <div class="prod-card" data-cat="cello"><div><div class="prod-top"><span class="b-tag" style="background:#DD1E24;border-radius:12px;">CELLO</span><span class="pill">Appliances</span></div><img src="cello-rice-cooker.jpg" alt="Cello Rice Cookers 1.8L & 2.8L" class="prod-img" /><h3>Cello Rice Cookers (1.8L &amp; 2.8L)</h3><p>Automatic electric rice cookers available in 1.8 Litre and 2.8 Litre capacities with keep-warm function.</p></div><button class="btn btn-outline" onclick="ask('Cello','Cello Rice Cookers (1.8L & 2.8L)')">Inquire Price / Stock</button></div>
+
+        <div class="prod-card" data-cat="cello"><div><div class="prod-top"><span class="b-tag" style="background:#DD1E24;border-radius:12px;">CELLO</span><span class="pill">Appliances</span></div><img src="cello-cooktop.jpg" alt="Cello Infra Cooktop Turbo 800" class="prod-img" /><h3>Cello Infra Cooktop Turbo 800</h3><p>High-efficiency infrared cooktop compatible with all flat-bottom cookware and digital temperature controls.</p></div><button class="btn btn-outline" onclick="ask('Cello','Cello Infra Cooktop Turbo 800')">Inquire Price / Stock</button></div>
+
+        <div class="prod-card" data-cat="cello"><div><div class="prod-top"><span class="b-tag" style="background:#DD1E24;border-radius:12px;">CELLO</span><span class="pill">Appliances</span></div><img src="cello-airfryer.jpg" alt="Cello Air Fryer 4.5L" class="prod-img" /><h3>Cello Air Fryer 4.5L</h3><p>Spacious 4.5 Litre rapid-air circulation fryer for healthy, low-oil crispy snacks, roasting, and baking.</p></div><button class="btn btn-outline" onclick="ask('Cello','Cello Air Fryer 4.5L')">Inquire Price / Stock</button></div>
+
+        <div class="prod-card" data-cat="cello"><div><div class="prod-top"><span class="b-tag" style="background:#DD1E24;border-radius:12px;">CELLO</span><span class="pill">Appliances</span></div><img src="cello-kettle.jpg" alt="Cello Electric Kettle 1.5L" class="prod-img" /><h3>Cello Electric Kettle 1.5L</h3><p>Fast-boiling 1.5 Litre stainless steel electric kettle with auto shut-off and dry-boil protection.</p></div><button class="btn btn-outline" onclick="ask('Cello','Cello Electric Kettle 1.5L')">Inquire Price / Stock</button></div>
+
+        <div class="prod-card" data-cat="cello"><div><div class="prod-top"><span class="b-tag" style="background:#DD1E24;border-radius:12px;">CELLO</span><span class="pill">Appliances</span></div><img src="cello-glass-kettle.jpg" alt="Cello Glass Kettle" class="prod-img" /><h3>Cello Glass Kettle</h3><p>Borosilicate glass electric kettle with LED illumination and rapid boiling for tea, coffee, and hot water.</p></div><button class="btn btn-outline" onclick="ask('Cello','Cello Glass Kettle')">Inquire Price / Stock</button></div>
+
+        <div class="prod-card" data-cat="cello"><div><div class="prod-top"><span class="b-tag" style="background:#DD1E24;border-radius:12px;">CELLO</span><span class="pill">Cookware</span></div><img src="cello-stove.jpg" alt="Cello Stove Collection" class="prod-img" /><h3>Cello Stove Collection</h3><p>Toughened glass-top and stainless steel gas stoves (2, 3 &amp; 4 burners) with high-efficiency brass burners.</p></div><button class="btn btn-outline" onclick="ask('Cello','Cello Stove Collection')">Inquire Price / Stock</button></div>
+
+        <div class="prod-card" data-cat="cello"><div><div class="prod-top"><span class="b-tag" style="background:#DD1E24;border-radius:12px;">CELLO</span><span class="pill">Tableware</span></div><img src="cello-tea-set.jpg" alt="Cello Tea Sets" class="prod-img" /><h3>Cello Tea Sets</h3><p>Elegant opalware and fine-finish tea sets—ideal for everyday hospitality and festive or wedding gifting.</p></div><button class="btn btn-outline" onclick="ask('Cello','Cello Tea Sets')">Inquire Price / Stock</button></div>
+
+        <div class="prod-card" data-cat="cello"><div><div class="prod-top"><span class="b-tag" style="background:#DD1E24;border-radius:12px;">CELLO</span><span class="pill">Tableware</span></div><img src="cello-cup-set.jpg" alt="Cello Cup Sets" class="prod-img" /><h3>Cello Cup Sets</h3><p>Chip-resistant, microwave-safe designer cup and saucer sets in multiple contemporary prints.</p></div><button class="btn btn-outline" onclick="ask('Cello','Cello Cup Sets')">Inquire Price / Stock</button></div>
+
+        <div class="prod-card" data-cat="cello"><div><div class="prod-top"><span class="b-tag" style="background:#DD1E24;border-radius:12px;">CELLO</span><span class="pill">Tableware</span></div><img src="cello-glass-set.jpg" alt="Cello Glass Sets" class="prod-img" /><h3>Cello Glass Sets</h3><p>Crystal-clear drinking water and juice glass sets crafted for durability, family use, and gift boxes.</p></div><button class="btn btn-outline" onclick="ask('Cello','Cello Glass Sets')">Inquire Price / Stock</button></div>
+
+        <!-- Hawkins -->
+        <div class="prod-card" data-cat="hawkins"><div><div class="prod-top"><span class="b-tag" style="background:#DB0000;font-family:Georgia,serif;">Hawkins</span><span class="pill">Cookware</span></div><img src="hawkins-cooker.jpg" alt="Hawkins Pressure Cookers 3L to 22L" class="prod-img" /><h3>Hawkins Pressure Cookers (3L to 22L)</h3><p>Complete range of sizes from 3 Litres up to 22 Litres (Classic, Contura, Stainless Steel &amp; Bigboy).</p></div><button class="btn btn-outline" onclick="ask('Hawkins','Hawkins Pressure Cookers (3L to 22L)')">Inquire Price / Stock</button></div>
+
+        <div class="prod-card" data-cat="hawkins"><div><div class="prod-top"><span class="b-tag" style="background:#DB0000;font-family:Georgia,serif;">Hawkins</span><span class="pill">Appliances</span></div><img src="hawkins-cooktop.jpg" alt="Hawkins Infra Cooktop" class="prod-img" /><h3>Hawkins Infra Cooktop</h3><p>Heavy-duty infrared cooktop engineered by Hawkins for uniform heating across steel, aluminium, and ceramic vessels.</p></div><button class="btn btn-outline" onclick="ask('Hawkins','Hawkins Infra Cooktop')">Inquire Price / Stock</button></div>
+
+        <!-- Safari -->
+        <div class="prod-card" data-cat="safari"><div><div class="prod-top"><span class="b-tag" style="background:#284290;">safari</span><span class="pill">Luggage</span></div><img src="safari-trolley.jpg" alt="Safari Trolley Bags 20, 24, 28" class="prod-img" /><h3>Safari Trolley Bags (20", 24", 28")</h3><p>Hard-shell and soft-sided spinner trolleys available in 20" (Cabin), 24" (Medium), and 28" (Large) sizes.</p></div><button class="btn btn-outline" onclick="ask('Safari','Safari Trolley Bags (20, 24, 28 inch)')">Inquire Price / Stock</button></div>
+
+        <!-- Synexon -->
+        <div class="prod-card" data-cat="synexon"><div><div class="prod-top"><span class="b-tag" style="background:#1E293B;color:#F59E0B;">SYNEXON</span><span class="pill">Luggage</span></div><img src="synexon-trolley.jpg" alt="Synexon Trolley Bags 20, 24, 28" class="prod-img" /><h3>Synexon Trolley Bags (20", 24", 28")</h3><p>Durable 360-degree dual-wheel travel trolleys available in 20" (Cabin), 24" (Medium), and 28" (Large) sizes.</p></div><button class="btn btn-outline" onclick="ask('Synexon','Synexon Trolley Bags (20, 24, 28 inch)')">Inquire Price / Stock</button></div>
+      </div>
     </div>
   </section>
 
@@ -252,72 +286,29 @@
   </footer>
 
   <script>
-    const logos = {
-      Cello: '<svg viewBox="0 0 110 30" height="24"><rect width="110" height="30" rx="15" fill="#DD1E24"/><text x="55" y="20" text-anchor="middle" fill="#FFF" font-weight="800" font-size="14" letter-spacing="1.5">CELLO</text></svg>',
-      Hawkins: '<svg viewBox="0 0 120 30" height="24"><rect width="120" height="30" rx="5" fill="#DB0000"/><text x="60" y="20" text-anchor="middle" fill="#FFF" font-family="Georgia,serif" font-weight="700" font-size="15">Hawkins</text></svg>',
-      Safari: '<svg viewBox="0 0 110 30" height="24"><rect width="110" height="30" rx="5" fill="#284290"/><text x="55" y="20" text-anchor="middle" fill="#FFF" font-weight="800" font-size="15" letter-spacing="1">safari</text></svg>',
-      Synexon: '<svg viewBox="0 0 120 30" height="24"><rect width="120" height="30" rx="5" fill="#1E293B"/><text x="60" y="20" text-anchor="middle" fill="#F59E0B" font-weight="800" font-size="13" letter-spacing="1">SYNEXON</text></svg>'
-    };
-
-    const items = [
-      ['cello','Cello','Appliances','cello-mixer.jpg','Cello Mixer Grinder','High-power copper motor mixer grinders with multi-purpose stainless steel jars for daily grinding and chutneys.'],
-      ['cello','Cello','Appliances','cello-rio.jpg','Cello Rio Juicer Mixer Grinder','All-in-one juicer mixer grinder designed for fresh fruit juicing, smooth blending, and masala grinding.'],
-      ['cello','Cello','Appliances','cello-rice-cooker.jpg','Cello Rice Cookers (1.8L & 2.8L)','Automatic electric rice cookers available in 1.8 Litre and 2.8 Litre capacities with keep-warm function.'],
-      ['cello','Cello','Appliances','cello-cooktop.jpg','Cello Infra Cooktop Turbo 800','High-efficiency infrared cooktop compatible with all flat-bottom cookware and digital temperature controls.'],
-      ['cello','Cello','Appliances','cello-airfryer.jpg','Cello Air Fryer 4.5L','Spacious 4.5 Litre rapid-air circulation fryer for healthy, low-oil crispy snacks, roasting, and baking.'],
-      ['cello','Cello','Appliances','cello-kettle.jpg','Cello Electric Kettle 1.5L','Fast-boiling 1.5 Litre stainless steel electric kettle with auto shut-off and dry-boil protection.'],
-      ['cello','Cello','Appliances','cello-glass-kettle.jpg','Cello Glass Kettle','Borosilicate glass electric kettle with LED illumination and rapid boiling for tea, coffee, and hot water.'],
-      ['cello','Cello','Cookware','cello-stove.jpg','Cello Stove Collection','Toughened glass-top and stainless steel gas stoves (2, 3 & 4 burners) with high-efficiency brass burners.'],
-      ['cello','Cello','Tableware','cello-tea-set.jpg','Cello Tea Sets','Elegant opalware and fine-finish tea sets—ideal for everyday hospitality and festive or wedding gifting.'],
-      ['cello','Cello','Tableware','cello-cup-set.jpg','Cello Cup Sets','Chip-resistant, microwave-safe designer cup and saucer sets in multiple contemporary prints.'],
-      ['cello','Cello','Tableware','cello-glass-set.jpg','Cello Glass Sets','Crystal-clear drinking water and juice glass sets crafted for durability, family use, and gift boxes.'],
-      ['hawkins','Hawkins','Cookware','hawkins-cooker.jpg','Hawkins Pressure Cookers (3L to 22L)','Complete range of sizes from 3 Litres up to 22 Litres (Classic, Contura, Stainless Steel & Bigboy).'],
-      ['hawkins','Hawkins','Appliances','hawkins-cooktop.jpg','Hawkins Infra Cooktop','Heavy-duty infrared cooktop engineered by Hawkins for uniform heating across steel, aluminium, and ceramic vessels.'],
-      ['safari','Safari','Luggage','safari-trolley.jpg','Safari Trolley Bags (20", 24", 28")','Hard-shell and soft-sided spinner trolleys available in 20" (Cabin), 24" (Medium), and 28" (Large) sizes.'],
-      ['synexon','Synexon','Luggage','synexon-trolley.jpg','Synexon Trolley Bags (20", 24", 28")','Durable 360-degree dual-wheel travel trolleys available in 20" (Cabin), 24" (Medium), and 28" (Large) sizes.']
-    ];
-
-    const grid = document.getElementById('productGrid');
-    grid.innerHTML = items.map(([cat, brand, tag, img, title, desc]) => `
-      <div class="prod-card" data-category="${cat}">
-        <div>
-          <div class="prod-top">${logos[brand]}<span class="pill">${tag}</span></div>
-          <img src="${img}" alt="${title}" class="prod-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22220%22><rect width=%22400%22 height=%22220%22 fill=%22%23EADCD1%22/><text x=%22200%22 y=%22115%22 text-anchor=%22middle%22 fill=%22%231C573E%22 font-family=%22sans-serif%22 font-weight=%22700%22 font-size=%2216%22>${encodeURIComponent(title)}</text></svg>'" />
-          <h3>${title}</h3>
-          <p>${desc}</p>
-        </div>
-        <button class="btn btn-outline inquire-btn" data-brand="${brand}" data-item="${title}">Inquire Price / Stock</button>
-      </div>
-    `).join('');
-
     document.getElementById('menuBtn').onclick = () => document.getElementById('navMenu').classList.toggle('show');
 
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.onclick = () => {
-        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const f = btn.dataset.filter;
-        document.querySelectorAll('.prod-card').forEach(c => c.style.display = (f === 'all' || c.dataset.category === f) ? 'flex' : 'none');
-      };
-    });
+    function filterItems(cat, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.prod-card').forEach(c => c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'flex' : 'none');
+    }
 
-    grid.onclick = e => {
-      const btn = e.target.closest('.inquire-btn');
-      if (!btn) return;
-      document.getElementById('interestCategory').value = btn.dataset.brand;
-      document.getElementById('custMessage').value = `Hi Mahadev Agencies, please share the price and availability for: ${btn.dataset.item}.`;
+    function ask(brand, item) {
+      document.getElementById('interestCategory').value = brand;
+      document.getElementById('custMessage').value = 'Hi Mahadev Agencies, please share the price and availability for: ' + item + '.';
       document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
       document.getElementById('custName').focus();
-    };
+    }
 
-    document.getElementById('inquiryForm').onsubmit = e => {
+    document.getElementById('inquiryForm').onsubmit = function(e) {
       e.preventDefault();
       const name = document.getElementById('custName').value.trim();
       const brand = document.getElementById('interestCategory').value;
       const st = document.getElementById('formStatus');
       st.style.display = 'block';
-      st.innerHTML = `Thank you, ${name}! Your inquiry for "${brand}" has been received. Message us on our <a href="https://www.facebook.com/share/1Ekyqcmeo3/?mibextid=wwXIfr" target="_blank" rel="noopener" style="text-decoration:underline;">Facebook Page</a> or visit us near J&amp;K Bank, Upper Gummat, Jammu (8 AM – 8 PM).`;
-      e.target.reset();
+      st.innerHTML = 'Thank you, ' + name + '! Your inquiry for "' + brand + '" has been received. Message us on our <a href="https://www.facebook.com/share/1Ekyqcmeo3/?mibextid=wwXIfr" target="_blank" rel="noopener" style="text-decoration:underline;">Facebook Page</a> or visit us near J&amp;K Bank, Upper Gummat, Jammu (8 AM – 8 PM).';
+      this.reset();
     };
   </script>
 </body>
