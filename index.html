@@ -13,6 +13,8 @@
       --brand-green-dark: #133E2C;
       --brand-cream: #EADCD1;
       --brand-cream-light: #F7F2EE;
+      --fb-blue: #1877F2;
+      --fb-blue-dark: #145DBF;
       --text-dark: #1A1F1C;
       --text-muted: #526058;
       --white: #FFFFFF;
@@ -59,6 +61,11 @@
       font-size: 0.85rem;
       padding: 8px 12px;
       text-align: center;
+    }
+
+    .top-bar a {
+      text-decoration: underline;
+      font-weight: 600;
     }
 
     /* Navigation */
@@ -125,7 +132,10 @@
     }
 
     .btn {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
       padding: 11px 22px;
       border-radius: 8px;
       font-weight: 600;
@@ -155,6 +165,16 @@
     .btn-outline:hover {
       background-color: var(--brand-green);
       color: var(--white);
+    }
+
+    .btn-facebook {
+      background-color: var(--fb-blue);
+      color: var(--white);
+    }
+
+    .btn-facebook:hover {
+      background-color: var(--fb-blue-dark);
+      transform: translateY(-1px);
     }
 
     .mobile-toggle {
@@ -208,7 +228,7 @@
 
     .hero-actions {
       display: flex;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
@@ -517,13 +537,20 @@
       border-radius: 12px;
       overflow: hidden;
       border: 2px solid var(--brand-cream);
-      height: 190px;
+      height: 185px;
     }
 
     .map-embed iframe {
       width: 100%;
       height: 100%;
       border: 0;
+    }
+
+    .store-cta-stack {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
     }
 
     .form-box {
@@ -564,6 +591,14 @@
       border-color: var(--brand-green);
     }
 
+    .divider-or {
+      text-align: center;
+      margin: 14px 0;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
     .form-status {
       margin-top: 14px;
       padding: 12px;
@@ -589,6 +624,11 @@
       margin-top: 6px;
     }
 
+    footer a {
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
     /* Responsive */
     @media (max-width: 900px) {
       .brand-logos-grid {
@@ -603,6 +643,10 @@
 
       .hero h1 {
         font-size: 2.15rem;
+      }
+
+      .store-cta-stack {
+        grid-template-columns: 1fr;
       }
 
       nav ul {
@@ -631,7 +675,8 @@
 
   <!-- Top Store Notice -->
   <div class="top-bar">
-    📍 Opposite Chaman Lal &amp; Sons, Upper Gummat, Jammu &nbsp;|&nbsp; 🕗 Open Daily: 8:00 AM – 8:00 PM
+    📍 Opposite Chaman Lal &amp; Sons, Upper Gummat, Jammu &nbsp;|&nbsp; 🕗 Open Daily: 8:00 AM – 8:00 PM &nbsp;|&nbsp;
+    <a href="https://www.facebook.com/share/1Ekyqcmeo3/?mibextid=wwXIfr" target="_blank" rel="noopener">Connect on Facebook</a>
   </div>
 
   <!-- Header -->
@@ -670,7 +715,11 @@
         </p>
         <div class="hero-actions">
           <a href="#products" class="btn btn-primary">Browse Catalog</a>
-          <a href="https://www.google.com/maps/search/?api=1&query=Opposite+Chaman+Lal+and+Sons+Upper+Gummat+Jammu" target="_blank" rel="noopener" class="btn btn-outline">Get Directions 📍</a>
+          <a href="https://www.facebook.com/share/1Ekyqcmeo3/?mibextid=wwXIfr" target="_blank" rel="noopener" class="btn btn-facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+            Facebook Inquiry
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Opposite+Chaman+Lal+and+Sons+Upper+Gummat+Jammu" target="_blank" rel="noopener" class="btn btn-outline">Directions 📍</a>
         </div>
       </div>
 
@@ -746,7 +795,7 @@
           <li><span class="check-icon">✓</span> <span><strong>100% Genuine Branded Stock:</strong> Official warranty-backed products from Cello, Hawkins, Safari, and Synexon.</span></li>
           <li><span class="check-icon">✓</span> <span><strong>Complete Size &amp; Model Range:</strong> Hawkins cookers from 3L up to 22L and trolley bags in 20", 24", and 28" sizes.</span></li>
           <li><span class="check-icon">✓</span> <span><strong>Extended Daily Hours:</strong> Open 12 hours every day from 8:00 AM to 8:00 PM at Upper Gummat.</span></li>
-          <li><span class="check-icon">✓</span> <span><strong>Wedding &amp; Corporate Gifting:</strong> Tea sets, cup sets, glass sets, and appliances available for bulk gifting orders.</span></li>
+          <li><span class="check-icon">✓</span> <span><strong>Quick Social &amp; In-Store Support:</strong> Message us directly on our official Facebook page or visit the counter for instant assistance.</span></li>
         </ul>
       </div>
     </div>
@@ -1037,14 +1086,14 @@
     <div class="container">
       <div class="section-header">
         <h2>Visit Us or Send an Inquiry</h2>
-        <p>Find us opposite Chaman Lal &amp; Sons at Upper Gummat, Jammu, or send a quick inquiry for pricing and availability.</p>
+        <p>Find us opposite Chaman Lal &amp; Sons at Upper Gummat, Jammu, message us on Facebook, or fill out the quick inquiry form below.</p>
       </div>
 
       <div class="contact-grid">
         <div class="info-box">
           <div>
             <h3>Store Information</h3>
-            <p style="opacity: 0.9;">Walk in anytime during store hours to see our complete Cello, Hawkins, Safari, and Synexon range.</p>
+            <p style="opacity: 0.9;">Walk in anytime during store hours or message our Facebook page for stock and price queries.</p>
 
             <div class="info-item">
               <strong>📍 Exact Store Address</strong>
@@ -1057,8 +1106,8 @@
             </div>
 
             <div class="info-item">
-              <strong>🏷️ Authorized Brands</strong>
-              <p>Cello • Hawkins • Safari • Synexon</p>
+              <strong>📘 Official Facebook Page</strong>
+              <p><a href="https://www.facebook.com/share/1Ekyqcmeo3/?mibextid=wwXIfr" target="_blank" rel="noopener" style="text-decoration: underline;">facebook.com/MahadevAgenciesJammu</a></p>
             </div>
           </div>
 
@@ -1072,9 +1121,12 @@
             </iframe>
           </div>
 
-          <div style="margin-top: 16px;">
-            <a href="https://www.google.com/maps/search/?api=1&query=Opposite+Chaman+Lal+and+Sons+Upper+Gummat+Jammu" target="_blank" rel="noopener" class="btn" style="background: var(--brand-cream); color: var(--brand-green); width: 100%;">
-              Open Exact Pin in Google Maps →
+          <div class="store-cta-stack">
+            <a href="https://www.google.com/maps/search/?api=1&query=Opposite+Chaman+Lal+and+Sons+Upper+Gummat+Jammu" target="_blank" rel="noopener" class="btn" style="background: var(--brand-cream); color: var(--brand-green);">
+              Google Maps 📍
+            </a>
+            <a href="https://www.facebook.com/share/1Ekyqcmeo3/?mibextid=wwXIfr" target="_blank" rel="noopener" class="btn btn-facebook">
+              Facebook Page ↗
             </a>
           </div>
         </div>
@@ -1105,10 +1157,18 @@
 
             <div class="form-group">
               <label for="custMessage">Your Message / Model Requirement *</label>
-              <textarea id="custMessage" rows="4" placeholder="Mention product name, capacity (e.g., 5L cooker or 24-inch trolley), or quantity..." required></textarea>
+              <textarea id="custMessage" rows="3" placeholder="Mention product name, capacity (e.g., 5L cooker or 24-inch trolley), or quantity..." required></textarea>
             </div>
 
             <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+
+            <div class="divider-or">— OR INQUIRE DIRECTLY ON SOCIAL —</div>
+
+            <a href="https://www.facebook.com/share/1Ekyqcmeo3/?mibextid=wwXIfr" target="_blank" rel="noopener" class="btn btn-facebook" style="width: 100%;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+              Message Mahadev Agencies on Facebook
+            </a>
+
             <div class="form-status" id="formStatus"></div>
           </form>
         </div>
@@ -1120,7 +1180,10 @@
   <footer>
     <div class="container">
       <strong>Mahadev Agencies</strong> — Bags, Luggage, Home &amp; Kitchen Appliances
-      <p>Opposite Chaman Lal &amp; Sons, Upper Gummat, Jammu | Open Daily: 8:00 AM – 8:00 PM</p>
+      <p>
+        Opposite Chaman Lal &amp; Sons, Upper Gummat, Jammu | Open Daily: 8:00 AM – 8:00 PM |
+        <a href="https://www.facebook.com/share/1Ekyqcmeo3/?mibextid=wwXIfr" target="_blank" rel="noopener">Official Facebook Page</a>
+      </p>
     </div>
   </footer>
 
@@ -1179,7 +1242,7 @@
       const brand = document.getElementById('interestCategory').value;
 
       formStatus.style.display = 'block';
-      formStatus.textContent = `Thank you, ${name}! Your inquiry for "${brand}" has been received. Visit us opposite Chaman Lal & Sons, Upper Gummat, Jammu (8 AM – 8 PM).`;
+      formStatus.innerHTML = `Thank you, ${name}! Your inquiry for "${brand}" has been received. You can also message us directly on our <a href="https://www.facebook.com/share/1Ekyqcmeo3/?mibextid=wwXIfr" target="_blank" rel="noopener" style="text-decoration: underline;">Facebook Page</a> or visit us opposite Chaman Lal &amp; Sons, Upper Gummat, Jammu (8 AM – 8 PM).`;
       inquiryForm.reset();
     });
   </script>
